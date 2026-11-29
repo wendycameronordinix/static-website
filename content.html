@@ -4,10 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <!-- Google Consent Mode v2 (defaults before GTM) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function(){
+      var saved = null;
+      try { saved = localStorage.getItem('ordinix_cookie_consent'); } catch (e) {}
+      gtag('consent', 'default', {
+        analytics_storage: saved === 'granted' ? 'granted' : 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5FPSF6FL');</script>
+  <!-- End Google Tag Manager -->
+
   <title>Content Creation, Substack &amp; #SphynxTex — Ordinix Limited</title>
   <meta name="description" content="Explore Wendy Cameron's content creation: the Ordinix Substack newsletter, the #SphynxTex YouTube playlist, and social media channels across YouTube, Facebook, X, TikTok, Instagram, Threads, and LinkedIn.">
   <meta name="keywords" content="Ordinix Substack, SphynxTex, Wendy Cameron, content creation, AI video, digital architecture, YouTube playlist">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://ordinix.co.uk/content.html">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:site_name" content="Ordinix Limited">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Content Creation, Substack &amp; #SphynxTex — Ordinix Limited">
+  <meta property="og:description" content="Read Ordinix on Substack, watch the main #SphynxTex YouTube playlist, and follow across YouTube, Facebook, X, TikTok, Instagram, Threads, and LinkedIn.">
+  <meta property="og:url" content="https://ordinix.co.uk/content.html">
+  <meta property="og:image" content="https://ordinix.co.uk/assets/ordinix-light-on-dark-transparent.png">
+
+  <!-- X / Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@wendymcameron">
+  <meta name="twitter:creator" content="@wendymcameron">
+  <meta name="twitter:title" content="Content Creation, Substack &amp; #SphynxTex — Ordinix Limited">
+  <meta name="twitter:description" content="Read Ordinix on Substack, watch the main #SphynxTex YouTube playlist, and follow across YouTube, Facebook, X, TikTok, Instagram, Threads, and LinkedIn.">
+  <meta name="twitter:image" content="https://ordinix.co.uk/assets/ordinix-light-on-dark-transparent.png">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -35,6 +79,10 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FPSF6FL"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <header>
     <div class="container nav-inner">
       <a href="index.html" style="text-decoration: none; border: none;">
@@ -260,8 +308,10 @@
         <a href="https://uk.linkedin.com/in/wendymcameron" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
       <p>Email: <a href="mailto:wendy.cameron@ordinix.co.uk">wendy.cameron@ordinix.co.uk</a> • Website: <a href="https://www.ordinix.co.uk/" target="_blank" rel="noreferrer">ordinix.co.uk</a></p>
-      <p style="margin-top:0.5rem;font-size:0.85rem;">© 2026 Ordinix Limited. All rights reserved.</p>
+      <p style="margin-top:0.5rem;font-size:0.85rem;">© 2026 Ordinix Limited. All rights reserved. • <a href="#" data-cookie-settings>Cookie Preferences</a></p>
     </div>
   </footer>
+
+  <script src="js/analytics-consent.js" defer></script>
 </body>
 </html>

@@ -48,6 +48,11 @@ document.addEventListener('DOMContentLoaded', function () {
         if (response.ok) {
           statusDiv.textContent = config.successText;
           statusDiv.classList.add('success');
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: 'form_submission',
+            form_id: config.formId
+          });
           form.reset();
         } else {
           throw new Error('Server responded with an error');
